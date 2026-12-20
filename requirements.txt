@@ -1,0 +1,15 @@
+torch>=2.1.0
+# Note: torch-geometric 2.8 requires torch<2.16 (uses removed torch.jit.script);
+# models/kg_encoder.py defaults to the pure-PyTorch relation-aware RGAT layer.
+torch-geometric>=2.4.0
+networkx>=3.1
+flwr>=1.7.0
+pandas>=2.0.0
+scikit-learn>=1.3.0
+numpy>=1.24.0
+matplotlib>=3.7.0
+pytest>=7.4.0
+
+# Optional extras for expert workflows:
+# xgboost>=2.0.0      # used automatically by train_tabular.py if installed
+# streamlit>=1.30.0   # interactive clinical explorer (streamlit run app.py)
